@@ -3,20 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Promo EDWM2611</title>
+    <title>Promo EDWM2611 - Informations</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
       <header>
         <img class="logo" src="images/logo.png" alt="Logo de l'ENI">
         <h1>Promo EDWM2611</h1>
-         <nav class="menu">
-            <ul>
+         <nav class="menu" aria-label="Menu principal">
+             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="preferences.html">Préférences</a></li>
-                <li><a href="carte.html">Cartes</a></li>
-                <li><a href="informations.html">Informations</a></li>
-            </ul>   
+                <li><a href="carte.html">Carte</a></li>
+                <li><a href="informations.html" aria-current="page">Informations</a></li>
+            </ul>  
         </nav>
-    </header>   
+    </header>  
+    <main>
+        <div class="infosGenerales">
+        <h2>Informations générales</h2>
+        <p>Formation du <strong>09/11/26</strong> au <strong>25/06/27</strong></p>
+        <p>Nombre d'apprenants : 3</p>
+        </div>
+        <section class="infos">
+            <article class="description">
+                <h3>Description</h3>
+                <div class="cadreInfos">
+                <p>La promo EDWM2611 suit la formation Développeur Web et Web Mobile de l'Eni qui prépare au titre professionnel de niveau bac+2.</p>
+                <p>Nous avons commencé par les bases de la programmation avec l'algorithmique et Java, puis le développement côté clien avec HTML et CSS et enfin JavaScript.</p>
+                <p>Ce site présente les élèves de la promo et met en pratique nos compétences acquises en ce début de formation.</p>
+                </div>
+            </article>
+            <article class="liensUtiles">
+                <h3>Liens utiles</h3>
+                <div class="cadreInfos">
+                <ul class="lesLiens">
+                    <li><a href="https://developer.mozilla.org/en-FR/" target="_blank" rel="noopener">MDN Web Docs</a></li>
+                    <li><a href="https://penpot.app/">Penpot</a></li>
+                    <li><a href="https://caniuse.com/">Can I Use</a></li>
+                </ul>
+                </div>
+            </article>
+        </section>
+        <a href="index.html" class="bouttonRetour">Retour à la page d'Accueil</a></li>
+        
+    </main> 
 </body>
+</html>

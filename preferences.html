@@ -3,20 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Promo EDWM2611</title>
+    <title>Promo EDWM2611 - Préférences</title>
+    <script src="preferences.js" defer></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
      <header>
         <img class="logo" src="images/logo.png" alt="Logo de l'ENI">
         <h1>Promo EDWM2611</h1>
-         <nav class="menu">
-            <ul>
+         <nav class="menu" aria-label="Menu principal">
+              <ul>
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="preferences.html">Préférences</a></li>
-                <li><a href="carte.html">Cartes</a></li>
+                <li><a href="preferences.html" aria-current="page">Préférences</a></li>
+                <li><a href="carte.html">Carte</a></li>
                 <li><a href="informations.html">Informations</a></li>
-            </ul>   
+            </ul>
         </nav>
     </header>  
+    <main>
+            <h2>Préférences du site</h2>
+        <form id="formulaire">
+            <div class="ligneForm">
+               <label for="theme">Thème du site</label> 
+               <select name="theme" id="theme">
+                    <option value="clair" selected>Clair</option>
+                    <option value="sombre">Sombre</option>
+                </select>
+            </div>
+            <fieldset class="ligneForm">
+                <legend>Format d'affichage de la liste des apprenants</legend>
+            <div >
+                <input type="radio" name="affichage" value="liste" id="listeTable" checked>
+                <label for="listeTable">Liste (Table)</label>
+            </div>
+            <div>
+                <input type="radio" name="affichage" value="carte" id="prefCarte">
+                <label for="prefCarte">Cartes (Grid)</label>
+            </div>
+            </fieldset>
+        
+            <div class="boutonsPreferences">
+            <a href="index.html" class="bouttonRetour">Retour à la page d'Accueil</a>
+            <button type="button" id="btnEnregistrer" class="bouttonRetour">Enregistrer</button>
+            </div>
+        </form>
+    </main>
 </body>
+</html>
