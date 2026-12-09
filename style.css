@@ -1,6 +1,25 @@
 body {
-    background-color: antiquewhite;
+    background-color: var(--fond);
+    color: var(--text);
 }
+body.clair {
+    --fond: antiquewhite;
+    --text: black;
+    --bordure: black;
+    --bouton: rgb(224, 201, 212);
+    --ligne-impaire: rgb(180, 153, 164);
+    --ligne-paire: rgb(226, 193, 207);
+}
+
+body.sombre {
+     --fond: #3b3445;
+    --text: #f5eef2;
+    --bordure: #d9c3cf;
+    --bouton: #7a5568;
+    --ligne-impaire: #4a4154;
+    --ligne-paire: #554b60;
+}
+
 
 header{
     display: flex;
@@ -24,12 +43,12 @@ header h1{
     padding: 10px 20px;             
     min-width: 110px;               
     text-align: center;
-    border: 2px solid black;    
-    color: black;
+    border: 2px solid var(--bordure);    
+    color: var(--text);
     text-decoration: none;          
-    background-color: rgb(224, 201, 212);
+    background-color: var(--bouton);
     border-radius: 10px;
-    box-shadow: 4px 4px black;
+    box-shadow: 4px 4px var(--bordure);
     font-size: 1.5rem;
 }
 .affichage {
@@ -54,7 +73,7 @@ fieldset legend{
 
 table{
     width: 90%;
-    border: 2px solid black;
+    border: 2px solid var(--bordure);
     border-collapse: collapse;
 }
 th {
@@ -62,17 +81,17 @@ th {
 }
 th, td {
     padding: 8px 12px;
-    border: 2px solid black;
+    border: 2px solid var(--bordure);
 }
 thead{
-    background-color: rgb(224, 201, 212);
+    background-color: var(--bouton);
 }
 tbody tr:nth-child(odd){
-    background-color: rgb(180, 153, 164);
+    background-color: var(--ligne-impaire);
     font-size: 1.3rem;
 }
 tbody tr:nth-child(even){
-    background-color: rgb(226, 193, 207);
+    background-color: var(--ligne-paire);
     font-size: 1.3rem;
 }
 
@@ -107,7 +126,7 @@ tbody tr:nth-child(even){
 }
 .cadreInfos {
     flex: 1;
-    border: 2px solid black;
+    border: 2px solid var(--bordure);
     padding: 15px;
 }
 .bouttonRetour{
@@ -117,12 +136,12 @@ tbody tr:nth-child(even){
 }
 
 .liensUtiles a {
-    color: black;
+    color: var(--text);
     font-weight: bold; 
     text-decoration: none; 
 }
 .liensUtiles a:visited {
-    color: black;
+    color: var(--text);
     font-weight: bold;  
 }
 .liensUtiles ul {
@@ -184,12 +203,13 @@ fieldset.ligneForm > div {
 }
 
 .carte{
-    border: 2px solid black;
+    border: 2px solid var(--bordure);
     border-radius: 20px;
     text-align: center;
     padding: 20px;
     font-size: 1.5rem;
 }
+
 @media (max-width: 768px) {
     .infos{
         flex-direction: column;
