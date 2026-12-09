@@ -209,7 +209,14 @@ fieldset.ligneForm > div {
     padding: 20px;
     font-size: 1.5rem;
 }
+            /* La Carte */
 
+#map {
+    height: 500px;
+    width: 80%;
+    margin: 20px auto;
+    border: 2px solid var(--bordure);
+}
 @media (max-width: 768px) {
     .infos{
         flex-direction: column;

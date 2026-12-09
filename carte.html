@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title class="titre">Promo EDWM2611</title>
+   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin="">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin="" defer></script>
+    <script src="carte.js" defer></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,9 +22,15 @@
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="preferences.html">Préférences</a></li>
-                <li><a href="carte.html">Carte</a></li>
+                <li><a href="carte.html" aria-current="page">Carte</a></li>
                 <li><a href="informations.html">Informations</a></li>
             </ul>   
         </nav>
     </header>  
+    <main>
+        <h2>Carte</h2>
+            <div id="map" aria-label="Carte des villes des apprenants"></div>
+            <a href="index.html" class="bouttonRetour">Retour à la page d'accueil</a>
+    </main>
 </body>
+</html>
