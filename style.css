@@ -103,6 +103,7 @@ tbody tr:nth-child(even){
     font-weight: bold;
     font-size: 1.6rem;
     margin-bottom: 5px;
+    text-align: center;
 }
 .cadreInfos {
     flex: 1;
@@ -170,6 +171,25 @@ fieldset.ligneForm > div {
     grid-column: 2;
 }
 
+                /* CSS des cartes */
+
+.cartes{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.cartes[hidden]{
+    display: none;
+}
+
+.carte{
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5rem;
+}
 @media (max-width: 768px) {
     .infos{
         flex-direction: column;
