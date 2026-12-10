@@ -1,11 +1,18 @@
 {
+  "nomProno":"DWWM2611",
+  "dateDebut":"2026-11-09",
+  "dateFin":"2027-06-25",
+  "description":["La promo EDWM2611 suit la formation Développeur Web et Web Mobile de l'Eni qui prépare au titre professionnel de niveau bac+2.",
+                "Nous avons commencé par les bases de la programmation avec l'algorithmique et Java, puis le développement côté clien avec HTML et CSS et enfin JavaScript.",
+                "Ce site présente les élèves de la promo et met en pratique nos compétences acquises en ce début de formation"],
+  "nbApprenants":"3",
   "apprenants" :[
   {
     "id": 1,
     "nom": "Guirbal",
     "prenom": "Liam",
     "ville": "Lunéville",
-    "avatar": "",
+    "avatar": "liam-guirbal.jpg",
     "anecdotes": "Est écrivain depuis bientot 5 ans !",
     "coordonnees": {
       "latitude": "48.5931",
@@ -17,7 +24,7 @@
     "nom": "Viola",
     "prenom": "Antonietta",
     "ville": "Savenay",
-    "avatar": "",
+    "avatar": "antonietta-viola.jpg",
     "anecdotes": "A vécu dans deux pays et travaillé dans cinq langues",
     "coordonnees": {
       "latitude": "47.3577",
@@ -29,7 +36,7 @@
     "nom": "Aboudaifane",
     "prenom": "Driss",
     "ville": "Angers",
-    "avatar": "",
+    "avatar": "driss-aboudaifane.jpg",
     "anecdotes": "Pratique le judo depuis 22 ans",
     "coordonnees": {
       "latitude": "47.4784",

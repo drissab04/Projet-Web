@@ -159,8 +159,13 @@ tbody tr:nth-child(even){
                                                         /* Page préférences */
 
 #formulaire {
-    max-width: 700px;
+    max-width: 90vh;
     margin: 50px auto;
+    font-size: 1.4rem;
+}
+#formulaire select, #formulaire button {
+    font: inherit;
+    padding: 5px 10px;
 }
 
 .ligneForm {
@@ -212,10 +217,35 @@ fieldset.ligneForm > div {
             /* La Carte */
 
 #map {
-    height: 500px;
+    height: 70vh;
     width: 80%;
     margin: 20px auto;
     border: 2px solid var(--bordure);
+}
+
+                /*Avatars */
+
+#modaleAvatar{
+    width: 13vh;
+    height: 13vh;
+    border-radius: 45%;
+    object-fit: cover; /* Pour que la photo ne soit pas déformé*/
+    object-position: center top; /* Pour que la photo soit centrée */
+}
+.modal-content{
+    background-color: var(--fond);
+    color: var(--text);
+    border: 2px solid var(--bordure);
+    font-size: 1.2rem;
+}
+.ficheModale {
+    font-weight: bold;
+}
+#modaleTitre{
+    font-weight: bold;
+}
+#modaleAnecdotes{
+    font-style: italic;
 }
 @media (max-width: 768px) {
     .infos{

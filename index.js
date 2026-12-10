@@ -1,3 +1,4 @@
+let listeApprenants = [];
 function chargerPromo(){
     fetch("promo.json")
         .then(res => res.json())
@@ -5,6 +6,7 @@ function chargerPromo(){
 }
 
 function afficherPromo(promo){
+    listeApprenants = promo.apprenants;
     const tabApprenants = document.getElementById("bodyTab");
      const cartesDeVisites = document.getElementById("vueCartes")
 
@@ -22,11 +24,14 @@ function afficherPromo(promo){
         ville.textContent = apprenants.ville
         ligne.appendChild(ville)
 
-        const detail = document.createElement("td")
-        const lienDetail = document.createElement("a")
-        lienDetail.href = "detail.html?id=" + apprenants.id;
-        lienDetail.textContent = "Détail";
-        detail.appendChild(lienDetail);
+        const detail = document.createElement("td");
+        const boutonDetail = document.createElement("button");
+        boutonDetail.type = "button";
+        boutonDetail.textContent = "Détail";
+        boutonDetail.setAttribute("data-bs-toggle", "modal");
+        boutonDetail.setAttribute("data-bs-target", "#modaleApprenant");
+        boutonDetail.dataset.id = apprenants.id;
+        detail.appendChild(boutonDetail);
         ligne.appendChild(detail);
        
 
@@ -44,10 +49,13 @@ function afficherPromo(promo){
        const villeCarteDeV = document.createElement("p");
        villeCarteDeV.textContent = apprenants.ville;
 
-       const detailCarteDeV = document.createElement("a");
-       detailCarteDeV.classList.add("bouttonRetour")
-       detailCarteDeV.href = "detail.html?id=" + apprenants.id;
+        const detailCarteDeV = document.createElement("button");
+       detailCarteDeV.type = "button";
+       detailCarteDeV.classList.add("bouttonRetour");
        detailCarteDeV.textContent = "Détail";
+       detailCarteDeV.setAttribute("data-bs-toggle", "modal");
+       detailCarteDeV.setAttribute("data-bs-target", "#modaleApprenant");
+       detailCarteDeV.dataset.id = apprenants.id;
 
        carteDeV.append(nomCarteDeV, prenomCarteDeV, villeCarteDeV, detailCarteDeV);
 
@@ -81,6 +89,25 @@ if (modeAffichage !== null){
 
     changerAffichage(pref.affichage);
 }
-    
+  const modale = document.getElementById("modaleApprenant");
+
+    modale.addEventListener("show.bs.modal", (event) => {
+    const bouton = event.relatedTarget;                       
+    const id = Number(bouton.dataset.id);                     
+    const apprenants = listeApprenants.find(a => a.id === id); 
+
+    document.getElementById("modaleNom").textContent = apprenants.nom;
+    document.getElementById("modalePrenom").textContent = apprenants.prenom;
+    document.getElementById("modaleVille").textContent = apprenants.ville;
+    document.getElementById("modaleAnecdotes").textContent = apprenants.anecdotes;
+
+    const avatar = document.getElementById("modaleAvatar");
+    if (apprenants.avatar === "") {
+        avatar.src = "images/avatars.png";                 
+    } else {
+        avatar.src = "images/avatars/" + apprenants.avatar;
+    }
+    avatar.alt = "Avatar de " + apprenants.prenom;
+});  
 chargerPromo();
 

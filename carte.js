@@ -1,4 +1,4 @@
-const map = L.map("map").setView([46.6, 2.5], 6);
+const map = L.map("map").setView([47.2, 4], 7);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,

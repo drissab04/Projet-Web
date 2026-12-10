@@ -12,6 +12,7 @@ enregistrer.addEventListener("click",() => {
     }
     localStorage.setItem("pref", JSON.stringify(pref));
    
+    
 })
 
 /* Réafficher les choix */
