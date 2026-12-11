@@ -103,7 +103,7 @@ if (modeAffichage !== null){
 
     const avatar = document.getElementById("modaleAvatar");
     if (apprenants.avatar === "") {
-        avatar.src = "images/avatars.png";                 
+        avatar.src = "images/avatar.png";                 
     } else {
         avatar.src = "images/avatars/" + apprenants.avatar;
     }

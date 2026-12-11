@@ -11,8 +11,8 @@ enregistrer.addEventListener("click",() => {
         affichage: document.querySelector('input[name="affichage"]:checked').value /* pas possible de créer une const pour ça */
     }
     localStorage.setItem("pref", JSON.stringify(pref));
-   
-    
+    document.body.classList.remove("clair", "sombre");   
+    document.body.classList.add(pref.theme);              
 })
 
 /* Réafficher les choix */

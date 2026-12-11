@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Promo EDWM2611 - Informations</title>
+    <script src="scriptCommun.js" defer></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <script src="theme.js"></script>
       <header>
         <img class="logo" src="images/logo.png" alt="Logo de l'ENI">
-        <h1 class="titre">Promo EDWM2611</h1>
+        <h1 class="titre" id="titrePromo"></h1>
          <nav class="menu" aria-label="Menu principal">
              <ul>
                 <li><a href="index.html">Accueil</a></li>
@@ -24,12 +25,12 @@
         <div class="infosGenerales">
         <h2>Informations générales</h2>
         <p>Formation du <strong><time id="dateDebut"></time></strong> au <strong><time id="dateFin"></time></strong></p>
-        <p>Nombre d'apprenants : 3</p>
+        <p>Nombre d'apprenants : <span id="nbApprenants"></span></p>
         </div>
         <section class="infos">
             <article class="description">
                 <h3>Description</h3>
-                <div class="cadreInfos" id="descriptions">
+                <div class="cadreInfos" id="description">
                 </div>
             </article>
             <article class="liensUtiles">
